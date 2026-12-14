@@ -1,29 +1,55 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio của Quách Đại Long — 3D Character Artist">
+  <meta name="description" content="Portfolio of Quách Đại Long, 3D Character Artist. Stylized, game-ready characters: sculpting, retopology, baking, texturing and presentation.">
+  <meta name="theme-color" content="#f2f1ed">
   <title>Quách Đại Long — 3D Character Artist</title>
+
+  <!-- Link preview (Facebook, Discord, LinkedIn, Zalo...) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Quách Đại Long — 3D Character Artist">
+  <meta property="og:description" content="Stylized, game-ready characters: from high-poly sculpt to clean topology, textures and final presentation.">
+  <meta property="og:url" content="https://quachdailong.github.io/">
+  <meta property="og:image" content="https://quachdailong.github.io/assets/hildur/project-elf.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1920">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151515'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%23f2f1ed'%3EQL%3C/text%3E%3Ccircle cx='54' cy='50' r='4' fill='%23ff5c35'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap">
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <div class="cursor-glow"></div>
 
-  <nav class="nav" aria-label="Primary navigation">
+  <nav class="nav" aria-label="Primary navigation" data-i18n-attr="aria-label:a.nav">
     <a class="logo" href="#home">QL<span>.</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
       <span class="nav-toggle-label">Menu</span>
       <span class="nav-toggle-icon" aria-hidden="true">＋</span>
     </button>
     <div class="nav-links" id="primary-navigation">
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
+      <a href="#work" data-i18n="nav.work">Work</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
     </div>
-    <a class="nav-cta" href="#contact">Let's talk ↗</a>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Language" data-i18n-attr="aria-label:a.lang">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      </div>
+      <a class="nav-cta" href="#contact" data-i18n="nav.cta">Let's talk ↗</a>
+    </div>
   </nav>
 
   <main>
@@ -33,90 +59,190 @@
       <div class="hero-bg-text">3D</div>
 
       <div class="hero-copy">
-        <p class="eyebrow"><span class="dot"></span> AVAILABLE FOR 3D CHARACTER ART</p>
+        <p class="eyebrow"><span class="dot"></span> <span data-i18n="hero.available">AVAILABLE FOR 3D CHARACTER ART</span></p>
         <h1>
           <span>3D CHARACTER</span>
           <em>ARTIST</em>
         </h1>
-        <p class="hero-description">
+        <p class="hero-description" data-i18n="hero.desc">
           I build stylized, game-ready characters — from high-poly sculpt
           to clean topology, textures and final presentation.
         </p>
 
         <div class="hero-actions">
-          <a class="button button-dark" href="#work">View my work <span>↓</span></a>
+          <a class="button button-dark" href="#work" data-i18n="hero.view">View my work <span>↓</span></a>
           <a class="text-link" href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer">ArtStation ↗</a>
         </div>
       </div>
 
       <div class="hero-visual">
         <div class="hero-frame">
-          <img src="assets/hero.jpg" alt="Featured 3D character">
-          <div class="frame-label">FEATURED / 001</div>
+          <img src="assets/hildur/project-elf.jpg" alt="Featured 3D character" width="1920" height="1920" fetchpriority="high" decoding="async" data-i18n-attr="alt:alt.hero">
+          <div class="frame-label" data-i18n="hero.label">FEATURED / 001</div>
         </div>
-        <div class="floating-tag tag-top">CHARACTER</div>
+        <div class="floating-tag tag-top" data-i18n="hero.tagTop">CHARACTER</div>
         <div class="floating-tag tag-bottom">GAME-READY</div>
       </div>
 
-      <div class="scroll-note">SCROLL TO EXPLORE ↓</div>
+      <div class="scroll-note" data-i18n="hero.scroll">SCROLL TO EXPLORE ↓</div>
     </section>
 
     <!-- SELECTED WORK -->
     <section class="work section" id="work">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">01 / Selected work</p>
-          <h2>Projects<span>.</span></h2>
+          <p class="eyebrow" data-i18n="work.eyebrow">01 / Selected work</p>
+          <h2 data-i18n="work.title">Projects<span>.</span></h2>
         </div>
-        <p class="section-intro">One featured character project, with the workflow overview below.</p>
+        <p class="section-intro" data-i18n="work.intro">One featured character project, alongside more character, prop and environment work.</p>
       </div>
 
       <div class="project-grid">
 
         <article class="project-card project-large">
-          <div class="project-image project-carousel" role="region" aria-roledescription="carousel" aria-label="Character Project image gallery">
+          <div class="project-image project-carousel" role="region" aria-roledescription="carousel" aria-label="Character Project image gallery" data-i18n-attr="aria-label:a.carousel">
             <div class="carousel-slides">
-              <button class="carousel-slide is-active" type="button" aria-label="Enlarge project image 1 of 3">
-                <img src="assets/project-elf.jpg" alt="Close-up render of the stylized character">
+              <button class="carousel-slide is-active" type="button" aria-label="Enlarge project image 1 of 8" data-i18n-attr="aria-label:a.enlarge1">
+                <img src="assets/hildur/project-elf.jpg" alt="Close-up render of the stylized character" width="1920" height="1920" loading="lazy" decoding="async" data-i18n-attr="alt:alt.elf">
               </button>
-              <button class="carousel-slide" type="button" aria-label="Enlarge project image 2 of 3" aria-hidden="true" tabindex="-1">
-                <img src="assets/project-study.jpg" alt="Full-body render of the same character">
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 2 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge2">
+                <img src="assets/hildur/project-study.jpg" alt="Full-body render of the same character" width="1920" height="2560" loading="lazy" decoding="async" data-i18n-attr="alt:alt.study">
               </button>
-              <button class="carousel-slide" type="button" aria-label="Enlarge project image 3 of 3" aria-hidden="true" tabindex="-1">
-                <img src="assets/project-process.jpg" alt="Front view render of the same character">
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 3 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge3">
+                <img src="assets/hildur/project-process.jpg" alt="Front view render of the same character" width="1920" height="1920" loading="lazy" decoding="async" data-i18n-attr="alt:alt.front">
+              </button>
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 4 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge4">
+                <img src="assets/hildur/long-elf-camera-4-fullquality-002.webp" alt="Wireframe view of the character model" width="1080" height="1080" loading="lazy" decoding="async" data-i18n-attr="alt:alt.wireframe">
+              </button>
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 5 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge5">
+                <img src="assets/hildur/camera-5.jpg" alt="Close detail of the character's costume" width="937" height="892" loading="lazy" decoding="async" data-i18n-attr="alt:alt.costume">
+              </button>
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 6 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge6">
+                <img src="assets/hildur/long-elf-fullquality-003.webp" alt="Close character portrait with sword" width="1920" height="2525" loading="lazy" decoding="async" data-i18n-attr="alt:alt.portrait">
+              </button>
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 7 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge7">
+                <img src="assets/hildur/long-elf-main-camera-fullquality-013.webp" alt="Full character render with sword" width="1920" height="1080" loading="lazy" decoding="async" data-i18n-attr="alt:alt.full013">
+              </button>
+              <button class="carousel-slide" type="button" aria-label="Enlarge project image 8 of 8" aria-hidden="true" tabindex="-1" data-i18n-attr="aria-label:a.enlarge8">
+                <img src="assets/hildur/long-elf-main-camera-fullquality-014.webp" alt="Full-body character presentation" width="1920" height="1080" loading="lazy" decoding="async" data-i18n-attr="alt:alt.full014">
               </button>
             </div>
             <span class="project-number">01</span>
             <button class="carousel-toggle" type="button" aria-pressed="false" aria-label="Pause automatic image rotation">Ⅱ</button>
-            <button class="carousel-control carousel-previous" type="button" aria-label="Previous project image">←</button>
-            <button class="carousel-control carousel-next" type="button" aria-label="Next project image">→</button>
-            <a class="view-project" href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer">VIEW PROJECT ↗</a>
+            <button class="carousel-control carousel-previous" type="button" aria-label="Previous project image" data-i18n-attr="aria-label:a.prev">←</button>
+            <button class="carousel-control carousel-next" type="button" aria-label="Next project image" data-i18n-attr="aria-label:a.next">→</button>
+            <a class="view-project" href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer" data-i18n="proj.view">VIEW PROJECT ↗</a>
           </div>
-          <dialog class="project-lightbox" aria-label="Enlarged project image">
+          <dialog class="project-lightbox" aria-label="Enlarged artwork image" data-i18n-attr="aria-label:a.lightbox">
             <div class="lightbox-toolbar">
-              <div class="lightbox-navigation" aria-label="Project images">
-                <button class="lightbox-previous" type="button" aria-label="Previous project image">←</button>
-                <span class="lightbox-counter" aria-live="polite">01 / 03</span>
-                <button class="lightbox-next" type="button" aria-label="Next project image">→</button>
+              <div class="lightbox-navigation" aria-label="Project images" data-i18n-attr="aria-label:a.projImages">
+                <button class="lightbox-previous" type="button" aria-label="Previous project image" data-i18n-attr="aria-label:a.prev">←</button>
+                <span class="lightbox-counter" aria-live="polite">01 / 08</span>
+                <button class="lightbox-next" type="button" aria-label="Next project image" data-i18n-attr="aria-label:a.next">→</button>
               </div>
-              <div class="lightbox-zoom-controls" aria-label="Image zoom controls">
-                <button class="lightbox-zoom-out" type="button" aria-label="Zoom out">−</button>
-                <button class="lightbox-zoom-reset" type="button" aria-label="Reset zoom">100%</button>
-                <button class="lightbox-zoom-in" type="button" aria-label="Zoom in">+</button>
+              <div class="lightbox-zoom-controls" aria-label="Image zoom controls" data-i18n-attr="aria-label:a.zoomControls">
+                <button class="lightbox-zoom-out" type="button" aria-label="Zoom out" data-i18n-attr="aria-label:a.zoomOut">−</button>
+                <button class="lightbox-zoom-reset" type="button" aria-label="Reset zoom" data-i18n-attr="aria-label:a.zoomReset">100%</button>
+                <button class="lightbox-zoom-in" type="button" aria-label="Zoom in" data-i18n-attr="aria-label:a.zoomIn">+</button>
               </div>
-              <button class="lightbox-close" type="button" aria-label="Close enlarged image">×</button>
+              <button class="lightbox-close" type="button" aria-label="Close enlarged image" data-i18n-attr="aria-label:a.close">×</button>
             </div>
             <div class="lightbox-stage">
-              <img class="lightbox-image" src="assets/project-elf.jpg" alt="Close-up render of the stylized character" draggable="false">
+            <img class="lightbox-image" src="assets/hildur/project-elf.jpg" alt="Close-up render of the stylized character" draggable="false">
             </div>
           </dialog>
           <div class="project-meta">
             <div>
-              <h3><a href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer">Character Project ↗</a></h3>
-              <p>Character art / production workflow</p>
+              <h3><a href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer" data-i18n="proj.title">Hildur ↗</a></h3>
+              <p data-i18n="proj.sub">Character art / production workflow</p>
             </div>
           </div>
         </article>
+
+        <div class="more-work-heading">
+          <p class="eyebrow" data-i18n="work.moreEyebrow">More selected work</p>
+          <p data-i18n="work.moreIntro">A few more character, prop and environment pieces.</p>
+        </div>
+
+        <div class="more-work-grid">
+          <article class="project-card artwork-card">
+            <div class="artwork-frame">
+              <button class="artwork-preview" type="button" data-gallery-index="0" aria-label="Open City image" data-i18n-attr="aria-label:a.openCity">
+                <img class="artwork-image" src="assets/work/city.jpg" alt="3D city street environment render" loading="lazy" decoding="async" data-i18n-attr="alt:alt.city">
+                <span class="artwork-open" aria-hidden="true">↗</span>
+              </button>
+              <span class="project-number">02</span>
+            </div>
+            <div class="project-meta">
+              <div><h3 data-i18n="work.city">City</h3><p data-i18n="work.citySub">3D environment / city street</p></div>
+            </div>
+          </article>
+
+          <article class="project-card artwork-card">
+            <div class="artwork-frame">
+              <button class="artwork-preview" type="button" data-gallery-index="0" aria-label="Open Bedroom image" data-i18n-attr="aria-label:a.openBedroom">
+                <img class="artwork-image" src="assets/work/bedroom.jpg" alt="Stylized 3D bedroom scene" loading="lazy" decoding="async" data-i18n-attr="alt:alt.bedroom">
+                <span class="artwork-open" aria-hidden="true">↗</span>
+              </button>
+              <span class="project-number">03</span>
+            </div>
+            <div class="project-meta">
+              <div><h3 data-i18n="work.bedroom">Bedroom</h3><p data-i18n="work.bedroomSub">3D environment / interior scene</p></div>
+            </div>
+          </article>
+
+          <article class="project-card artwork-card">
+            <div class="artwork-frame">
+              <button class="artwork-preview" type="button" data-gallery-index="0" aria-label="Open NGai character images" data-i18n-attr="aria-label:a.openNgai">
+                <img class="artwork-image artwork-contain" src="assets/work/ngai-main.jpg" alt="Stylized chibi character render" loading="lazy" decoding="async" data-i18n-attr="alt:alt.ngaiMain">
+                <span class="artwork-open" aria-hidden="true">↗</span>
+              </button>
+              <span class="project-number">04</span>
+              <div class="artwork-thumbnails">
+                <button class="artwork-preview" type="button" data-gallery-index="1" aria-label="Open NGai alternate view" data-i18n-attr="aria-label:a.openNgaiAlt">
+                  <img class="artwork-image artwork-contain" src="assets/work/ngai-camera.jpg" alt="Alternate view of the stylized chibi character" loading="lazy" decoding="async" data-i18n-attr="alt:alt.ngaiAlt">
+                </button>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><h3>NGai</h3><p data-i18n="work.ngaiSub">Stylized character / two views</p></div>
+            </div>
+          </article>
+
+          <article class="project-card artwork-card">
+            <div class="artwork-frame">
+              <button class="artwork-preview" type="button" data-gallery-index="0" aria-label="Open Paradise character images" data-i18n-attr="aria-label:a.openParadise">
+                <img class="artwork-image" src="assets/work/paradise-scene5.jpg" alt="Character render in a desert setting" loading="lazy" decoding="async" data-i18n-attr="alt:alt.paradiseMain">
+                <span class="artwork-open" aria-hidden="true">↗</span>
+              </button>
+              <span class="project-number">05</span>
+              <div class="artwork-thumbnails">
+                <button class="artwork-preview" type="button" data-gallery-index="1" aria-label="Open Paradise poster" data-i18n-attr="aria-label:a.openParadisePoster">
+                  <img class="artwork-image" src="assets/work/paradise-poster.jpg" alt="Paradise project poster" loading="lazy" decoding="async" data-i18n-attr="alt:alt.paradisePoster">
+                </button>
+                <button class="artwork-preview" type="button" data-gallery-index="2" aria-label="Open Paradise scene view" data-i18n-attr="aria-label:a.openParadiseScene">
+                  <img class="artwork-image" src="assets/work/paradise-scene2.jpg" alt="Character in a city scene beside a vehicle" loading="lazy" decoding="async" data-i18n-attr="alt:alt.paradiseScene">
+                </button>
+              </div>
+            </div>
+            <div class="project-meta">
+              <div><h3>Paradise</h3><p data-i18n="work.paradiseSub">Character and environment / three views</p></div>
+            </div>
+          </article>
+
+          <article class="project-card artwork-card">
+            <div class="artwork-frame">
+              <button class="artwork-preview" type="button" data-gallery-index="0" aria-label="Open Truong Kiem image" data-i18n-attr="aria-label:a.openSword">
+                <img class="artwork-image artwork-contain" src="assets/work/truong-kiem.jpg" alt="3D sword prop render" loading="lazy" decoding="async" data-i18n-attr="alt:alt.sword">
+                <span class="artwork-open" aria-hidden="true">↗</span>
+              </button>
+              <span class="project-number">06</span>
+            </div>
+            <div class="project-meta">
+              <div><h3 data-i18n="work.sword">Trường Kiếm</h3><p data-i18n="work.swordSub">3D prop / sword</p></div>
+            </div>
+          </article>
+        </div>
 
       </div>
     </section>
@@ -124,44 +250,44 @@
     <!-- ABOUT -->
     <section class="about section" id="about">
       <div class="section-heading">
-        <p class="eyebrow">02 / About me</p>
-        <h2>Building characters<br><em>with purpose.</em></h2>
+        <p class="eyebrow" data-i18n="about.eyebrow">02 / About me</p>
+        <h2 data-i18n="about.title">Building characters<br><em>with purpose.</em></h2>
       </div>
 
       <div class="about-grid">
         <div class="about-image">
-          <img src="assets/profile.jpg" alt="Quách Đại Long">
+          <img src="assets/profile.jpg" alt="Portrait of Quách Đại Long" width="1365" height="2048" loading="lazy" decoding="async" data-i18n-attr="alt:alt.profile">
           <span>QUÁCH ĐẠI LONG / 3D ARTIST</span>
         </div>
 
         <div class="about-copy">
-          <p class="about-lead">
+          <p class="about-lead" data-i18n="about.lead">
             I'm a 3D Character Artist focused on stylized characters
             and game-ready workflows.
           </p>
-          <p>
+          <p data-i18n="about.p1">
             My workflow starts from sculpting and shape language, then moves
             through retopology, UVs, baking and texturing before the final render.
             I enjoy turning a simple idea into a character that feels designed,
             readable and ready for a game.
           </p>
-          <p>
+          <p data-i18n="about.p2">
             Currently developing my portfolio through character projects,
             anatomy studies and production-focused workflows.
           </p>
 
           <div class="about-details">
             <div>
-              <span>Based in</span>
-              <strong>Vietnam</strong>
+              <span data-i18n="about.based">Based in</span>
+              <strong data-i18n="about.basedVal">Vietnam</strong>
             </div>
             <div>
-              <span>Focus</span>
-              <strong>3D Characters</strong>
+              <span data-i18n="about.focus">Focus</span>
+              <strong data-i18n="about.focusVal">3D Characters</strong>
             </div>
             <div>
-              <span>Level</span>
-              <strong>Developing</strong>
+              <span data-i18n="about.level">Level</span>
+              <strong data-i18n="about.levelVal">Developing</strong>
             </div>
           </div>
         </div>
@@ -172,8 +298,8 @@
     <section class="skills section" id="skills">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">03 / Skills & workflow</p>
-          <h2>What I do<span>.</span></h2>
+          <p class="eyebrow" data-i18n="skills.eyebrow">03 / Skills & workflow</p>
+          <h2 data-i18n="skills.title">What I do<span>.</span></h2>
         </div>
       </div>
 
@@ -181,12 +307,12 @@
         <div class="skill-row">
           <span class="skill-index">01</span>
           <h3>Sculpting</h3>
-          <p>ZBrush / High-poly character sculpt</p>
+          <p data-i18n="sk.sculpt">ZBrush / High-poly character sculpt</p>
         </div>
         <div class="skill-row">
           <span class="skill-index">02</span>
           <h3>Retopology</h3>
-          <p>MAYA / Clean game-ready topology</p>
+          <p data-i18n="sk.retopo">MAYA / Clean game-ready topology</p>
         </div>
         <div class="skill-row">
           <span class="skill-index">03</span>
@@ -196,12 +322,12 @@
         <div class="skill-row">
           <span class="skill-index">04</span>
           <h3>Texturing</h3>
-          <p>Substance 3D Painter / Material definition</p>
+          <p data-i18n="sk.texture">Substance 3D Painter / Material definition</p>
         </div>
         <div class="skill-row">
           <span class="skill-index">05</span>
-          <h3>Presentation</h3>
-          <p>Marmoset Toolbag / Lighting / Final render</p>
+          <h3 data-i18n="sk.presentH">Presentation</h3>
+          <p data-i18n="sk.present">Marmoset Toolbag / Lighting / Final render</p>
         </div>
       </div>
 
@@ -216,12 +342,12 @@
     <!-- PROCESS -->
     <section class="process section" id="process">
       <div class="section-heading">
-        <p class="eyebrow">04 / Process</p>
-        <h2>From idea<br>to <em>character.</em></h2>
+        <p class="eyebrow" data-i18n="proc.eyebrow">04 / Process</p>
+        <h2 data-i18n="proc.title">From idea<br>to <em>character.</em></h2>
       </div>
 
-      <p class="workflow-caption">Sculpt <span aria-hidden="true">→</span> Retopology <span aria-hidden="true">→</span> UV <span aria-hidden="true">→</span> Baking <span aria-hidden="true">→</span> Texturing <span aria-hidden="true">→</span> Presentation</p>
-      <ol class="process-grid" aria-label="Character production workflow">
+      <p class="workflow-caption" data-i18n="proc.caption">Sculpt <span aria-hidden="true">→</span> Retopology <span aria-hidden="true">→</span> UV <span aria-hidden="true">→</span> Baking <span aria-hidden="true">→</span> Texturing <span aria-hidden="true">→</span> Presentation</p>
+      <ol class="process-grid" aria-label="Character production workflow" data-i18n-attr="aria-label:a.process">
         <li class="process-step">
           <span>01</span>
           <h3>Sculpt</h3>
@@ -244,18 +370,35 @@
         </li>
         <li class="process-step">
           <span>06</span>
-          <h3>Presentation</h3>
+          <h3 data-i18n="sk.presentH">Presentation</h3>
         </li>
       </ol>
     </section>
 
     <!-- CONTACT -->
     <section class="contact section" id="contact">
-      <p class="eyebrow">05 / Contact</p>
-      <h2>Have a project<br>in mind?</h2>
-      <p class="contact-text">I'm open to 3D character art opportunities, collaborations and creative projects.</p>
+      <p class="eyebrow" data-i18n="contact.eyebrow">05 / Contact</p>
+      <h2 data-i18n="contact.title">Have a project<br>in mind?</h2>
+      <p class="contact-text" data-i18n="contact.text">I'm open to 3D character art opportunities, collaborations and creative projects.</p>
 
-      <a class="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=longd67647@gmail.com" target="_blank" rel="noopener noreferrer">longd67647@gmail.com <span>↗</span></a>
+      <div class="contact-list">
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.emailLabel">Email</span>
+          <a class="email-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=longd67647@gmail.com" target="_blank" rel="noopener noreferrer">longd67647@gmail.com <span>↗</span></a>
+          <div class="contact-actions" aria-live="polite">
+            <button class="copy-btn" type="button" data-copy="longd67647@gmail.com" data-i18n="contact.copyEmail">Copy email</button>
+            <a class="mini-link" href="mailto:longd67647@gmail.com" data-i18n="contact.mailApp">Open in mail app</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="contact.phoneLabel">Phone</span>
+          <a class="email-link phone-link" href="tel:+84348339760">+84 348 339 760</a>
+          <div class="contact-actions" aria-live="polite">
+            <button class="copy-btn" type="button" data-copy="+84348339760" data-i18n="contact.copyPhone">Copy number</button>
+          </div>
+        </div>
+      </div>
 
       <div class="contact-bottom">
         <a href="https://www.artstation.com/quachdailong" target="_blank" rel="noopener noreferrer">ARTSTATION ↗</a>
@@ -267,10 +410,10 @@
 
   <footer>
     <span>3D CHARACTER ARTIST</span>
-    <span>BUILT WITH HTML / CSS / JS</span>
+    <span data-i18n="footer.built">BUILT WITH HTML / CSS / JS</span>
   </footer>
 
-    <button class="back-to-top" aria-label="Back to top">↑</button>
+  <button class="back-to-top" aria-label="Back to top" data-i18n-attr="aria-label:a.top">↑</button>
 
   <script src="script.js"></script>
 </body>
